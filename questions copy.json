@@ -1,0 +1,625 @@
+{
+  "heading": "G2Eng_Extra_Worksheet1",
+  "topics": [
+    {
+      "heading": "English Worksheet-I",
+      "questions": [
+  {
+    "questionNo": 1,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Which word is a proper noun?",
+    "options": [
+      { "text": "dog" },
+      { "text": "cat" },
+      { "text": "Fluffy" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Which word is a common noun?",
+    "options": [
+      { "text": "Sarah" },
+      { "text": "girl" },
+      { "text": "London" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Which of these is a proper noun?",
+    "options": [
+      { "text": "school" },
+      { "text": "teacher" },
+      { "text": "Monday" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Which is the singular form of \"boxes\"?",
+    "options": [
+      { "text": "Boxe" },
+      { "text": "Boxes" },
+      { "text": "Box" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "section": "mcq",
+    "marks": 1,
+    "question": "What is the plural of \"child\"?",
+    "options": [
+      { "text": "Childs" },
+      { "text": "Children" },
+      { "text": "Childes" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "section": "mcq",
+    "marks": 1,
+    "question": "What is the plural of \"tooth\"?",
+    "options": [
+      { "text": "Tooths" },
+      { "text": "Teeths" },
+      { "text": "Teeth" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "section": "mcq",
+    "marks": 1,
+    "question": "What do we call a group of birds?",
+    "options": [
+      { "text": "Pack" },
+      { "text": "Flock" },
+      { "text": "Swarm" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "section": "mcq",
+    "marks": 1,
+    "question": "What is a group of players called?",
+    "options": [
+      { "text": "Team" },
+      { "text": "Herd" },
+      { "text": "Colony" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "section": "mcq",
+    "marks": 1,
+    "question": "What do we call a group of wolves?",
+    "options": [
+      { "text": "Pride" },
+      { "text": "Flock" },
+      { "text": "Pack" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Which word means the same as \"noisy\"?",
+    "options": [
+      { "text": "Quiet" },
+      { "text": "Loud" },
+      { "text": "Soft" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "section": "mcq",
+    "marks": 1,
+    "question": "\"Silent\" is the same as:",
+    "options": [
+      { "text": "Loud" },
+      { "text": "Noisy" },
+      { "text": "Quiet" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "section": "mcq",
+    "marks": 1,
+    "question": " Identify the neuter gender noun in the following list:",
+    "options": [
+      { "text": "Stallion" },
+      { "text": "Book" },
+      { "text": "Actress" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "section": "mcq",
+    "marks": 1,
+    "question": "The noun \"lioness\" is a masculine gender noun.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Identify the masculine gender noun.",
+    "options": [
+      { "text": "Actress" },
+      { "text": "City" },
+      { "text": "Man" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Hear the sound and find out which word has 2 syllables.",
+    "options": [
+      { 
+        "text": "dog",
+        "image": "./assests/option/1.png",
+        "sound": "./assests/sounds/dog.mp3" 
+    },
+      { 
+        "text": "cat",
+        "image": "./assests/option/2.png",
+        "sound": "./assests/sounds/cat.mp3" 
+    },
+      { 
+        "text": "rabbit",
+        "image": "./assests/option/3.png",
+        "sound": "./assests/sounds/rabbit.mp3" 
+    }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 16,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Hear the word and choose how many syllables are in the word.",
+    "image": "./assests/images/1.png",
+    "sound": "./assests/sounds/rainbow.mp3",
+    "options": [
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "3" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "section": "mcq",
+    "marks": 1,
+    "question": "The word \"apple\" has ____ syllables.",
+    "options": [
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "3" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "section": "mcq",
+    "marks": 1,
+    "image": "./assests/images/2.png",
+    "sound": "./assests/sounds/sit.mp3",
+    "question": "Hear the word and choose the vowel which makes the short vowel sound:",
+    "options": [
+      { "text": "e" },
+      { "text": "i" },
+      { "text": "u" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "section": "mcq",
+    "marks": 1,
+    "image": "./assests/images/3.png",
+    "sound": "./assests/sounds/lamp.mp3",
+    "question": " Hear the word and choose the vowel which makes the short vowel sound:",
+    "options": [
+      { "text": "u" },
+      { "text": "o" },
+      { "text": "a" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "section": "mcq",
+    "marks": 1,
+    "image": "./assests/images/4.png",
+    "sound": "./assests/sounds/rose.mp3",
+    "question": "Hear the word and choose which vowel made the long vowel sound.",
+    "options": [
+      { "text": "a" },
+      { "text": "e" },
+      { "text": "o" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 21,
+    "section": "mcq",
+    "marks": 1,
+    "image": "./assests/images/5.png",
+    "sound": "./assests/sounds/nine.mp3",
+    "question": "Hear the word and choose which vowel made the long vowel sound.",
+    "options": [
+      { "text": "i" },
+      { "text": "e" },
+      { "text": "a" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 22,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Which of the following words has a short vowel sound for the vowel “i”?",
+    "options": [
+      { "text": "Set" },
+      { "text": "Cut" },
+      { "text": "Fit" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 23,
+    "section": "mcq",
+    "marks": 1,
+    "question": "The word “Kind” has a long vowel sound for the vowel “i.”",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 24,
+    "section": "mcq",
+    "marks": 1,
+    "question": "The word “Train” has a long vowel sound for the vowel “a.”",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 25,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Complete the spelling by filling in the blank: _OTO",
+    "image": "./assests/images/6.png",
+    "sound": "./assests/sounds/photo.mp3",
+    "options": [
+      { "text": "F" },
+      { "text": "FF" },
+      { "text": "PH" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 26,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Complete the spelling by filling in the blank: CLI_",
+    "image": "./assests/images/7.png",
+    "sound": "./assests/sounds/cliff.mp3",
+    "options": [
+      { "text": "F" },
+      { "text": "FF" },
+      { "text": "PH" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 27,
+    "section": "mcq",
+    "marks": 1,
+    "image": "./assests/images/8.png",
+    "sound": "./assests/sounds/leaf.mp3",
+    "question": "Hear the word and choose the correct spelling:",
+    "options": [
+      { "text": "Liif" },
+      { "text": "Life" },
+      { "text": "Leaf" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 28,
+    "section": "mcq",
+    "marks": 1,
+    "image": "./assests/images/9.png",
+    "sound": "./assests/sounds/fish.mp3",
+    "question": "Hear the word and choose if the word has a ‘single f’ or a ‘double f’:",
+    "options": [
+      { "text": "f" },
+      { "text": "ff" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 29,
+    "section": "mcq",
+    "marks": 1,
+    "image": "./assests/images/10.png",
+    "sound": "./assests/sounds/soft.mp3",
+    "question": "Hear the word and choose if the word has a ‘single f’ or a ‘double f’:",
+    "options": [
+      { "text": "f" },
+      { "text": "ff" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 30,
+    "section": "mcq",
+    "marks": 1,
+    "image": "./assests/images/11.png",
+    "sound": "./assests/sounds/bell.mp3",
+    "question": "Hear the word and find out how many times the letter “L” appeared:",
+    "options": [
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "0" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 31,
+    "section": "mcq",
+    "marks": 1,
+    "image": "./assests/images/12.png",
+    "sound": "./assests/sounds/feel.mp3",
+    "question": "Hear the word and choose the correct spelling: ",
+    "options": [
+      { "text": "Fell" },
+      { "text": "Feel" },
+      { "text": "File" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 32,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Which of the following words has a different diphthong?",
+    "options": [
+      { "text": "Cow" },
+      { "text": "Boy" },
+      { "text": "Toy" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 33,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Which of these words starts with the letter C?",
+    "options": [
+      { 
+        "text": "key",
+        "image": "./assests/option/4.png",
+        "sound": "./assests/sounds/key.mp3" 
+    },
+      { 
+        "text": "kite",
+        "image": "./assests/option/5.png",
+        "sound": "./assests/sounds/kite.mp3" 
+    },
+      { 
+        "text": "class",
+        "image": "./assests/option/6.png",
+        "sound": "./assests/sounds/class.mp3" 
+    }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 34,
+    "section": "mcq",
+    "marks": 1,
+    "image": "./assests/images/13.png",
+    "sound": "./assests/sounds/fear.mp3",
+    "question": "Hear the word and choose the correct spelling:",
+    "options": [
+      { "text": "Fear" },
+      { "text": "Feer" },
+      { "text": "Faer" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 35,
+    "section": "mcq",
+    "marks": 1,
+    "image": "./assests/images/14.png",
+    "sound": "./assests/sounds/read.mp3",
+    "question": "Hear the word<br>Fill in the blank: I like to ____ books.",
+    "options": [
+      { "text": "Reed" },
+      { "text": "Read" },
+      { "text": "Red" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 36,
+    "section": "mcq",
+    "marks": 1,
+    "question": "The word \"Cake\" has a \"K\" sound at the beginning.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 37,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Which word ends with the same sound as \"Duck\"?",
+    "options": [
+      { "text": "Lock" },
+      { "text": "Cat" },
+      { "text": "Queen" },
+      { "text": "Kite" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 38,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Hear the word and find the diphthong:",
+    "options": [
+      { "text": "oi" },
+      { "text": "oy" },
+      { "text": "ow" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 39,
+    "section": "mcq",
+    "marks": 1,
+    "question": "In \"train,\" where is the \"ai\" sound?",
+    "options": [
+      { "text": "At the beginning" },
+      { "text": "In the middle" },
+      { "text": "At the end" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 40,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Which word has \"ay\" at the end?",
+    "options": [
+      { 
+        "text": "stay",
+        "image": "./assests/option/7.png",
+        "sound": "./assests/sounds/stay.mp3" 
+    },
+      { 
+        "text": "main",
+        "image": "./assests/option/8.png",
+        "sound": "./assests/sounds/main.mp3" 
+    },
+      { 
+        "text": "sail",
+        "image": "./assests/option/9.png",
+        "sound": "./assests/sounds/sail.mp3" 
+    }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 41,
+    "section": "mcq",
+    "marks": 1,
+    "passage": "The Little Cloud That Wanted to Travel\n\nOne morning, a small white cloud floated high in the blue sky. His name was Puffy. Puffy watched the birds flying and thought, \"I want to travel too!\"\n\nSo Puffy asked the wind, \"Can you help me move across the sky?\"\n\nThe wind whooshed gently and said, \"Of course!\"\n\nSoon, Puffy floated over green fields, tall mountains, and shiny rivers. He saw children playing in a park and farmers working on their farms.\n\nAfter a long journey, Puffy felt heavy. \"Oh no!\" he said.\n\nThe wind whispered, \"It is time for you to help the earth.\"\n\nPuffy slowly turned into tiny raindrops and fell on the thirsty plants below.\n\nThe flowers smiled, the grass sparkled, and the trees drank happily.\n\nPuffy was gone, but he felt proud.\n\nHe had travelled the world and helped it too.",
+  "passageTitle": "Read the following story and answer the given questions below.",
+  "showPassage": true,
+    "question": "What did Puffy want to do?",
+    "options": [
+      { "text": "Sleep in the sky" },
+      { "text": "Travel across the sky" },
+      { "text": "Catch birds" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 42,
+    "section": "mcq",
+     "passageGroup": "reading",
+    "marks": 1,
+    "question": "What did Puffy see during his journey?",
+    "options": [
+      { "text": "Oceans and ships" },
+      { "text": "Cities and buildings" },
+      { "text": "Green fields, mountains, and rivers" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 43,
+    "section": "mcq",
+    "marks": 1,
+     "passageGroup": "reading",
+    "question": "What happened when Puffy turned into raindrops?",
+    "options": [
+      { "text": "The plants and trees got water" },
+      { "text": "The sky became dark forever" },
+      { "text": "The wind disappeared" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 44,
+    "section": "mcq",
+    "marks": 1,
+     "passageGroup": "reading",
+    "question": "How did Puffy feel at the end of the story?",
+    "options": [
+      { "text": "Angry" },
+      { "text": "Proud" },
+      { "text": "Scared" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 45,
+    "section": "mcq",
+    "marks": 1,
+     "passageGroup": "reading",
+    "question": "What is the moral of the story?",
+    "options": [
+      { "text": "Travelling is always easy" },
+      { "text": "Clouds should stay in one place" },
+      { "text": "Helping others makes us feel happy and proud" }
+    ],
+    "answer": 2
+  },
+  {
+          "questionNo": 1,
+          "marks": 5,
+          "section": "long",
+          "question": "Imagine you are spending a beautiful day at Riverbend Park!<br>Write a paragraph in about 70-80 words describing the scene.<ul><li>What do you see?</li> <li>What is happening? </li><li>How is the weather?</li><li>And what other activities are going on?</li></ul>",
+          "text_area": "",
+          "answer": ["A yellow school bus just arrived at Riverbend Park, bringing kids for a fun field trip! The park is bustling with activity. Under some large shady trees, a family is having a delicious picnic. Munch, crunch! Nearby, children are running and playing happily in the tall green grass. A few other people are taking photos, capturing the special moments. One person is even painting a beautiful picture! Swoosh, paint on the canvas! It looks like everyone is having a wonderful time at the park."]
+  }
+]
+
+    }
+  ]
+}

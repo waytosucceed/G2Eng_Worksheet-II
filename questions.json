@@ -1,0 +1,527 @@
+{
+  "heading": "G2Eng_Extra_Worksheet2",
+  "topics": [
+    {
+      "heading": "English Worksheet-II",
+      "questions": [
+  {
+    "questionNo": 1,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Which word has a different 'o' sound from the others?",
+    "options": [
+      { "text": "boat" },
+      { "text": "lot" },
+      { "text": "cot" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Which word has the same 'oo' sound as 'look' and rhymes with 'look'?",
+    "options": [
+      { 
+        "text": "moon",
+        "image": "./assests/option/1.png",
+        "sound": "./assests/sounds/moon.mp3" 
+    },
+      { 
+        "text": "book",
+        "image": "./assests/option/2.png",
+        "sound": "./assests/sounds/book.mp3" 
+    },
+      { 
+        "text": "cool",
+        "image": "./assests/option/3.png",
+        "sound": "./assests/sounds/cool.mp3" 
+    }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Choose the word where 'K' is silent:",
+    "options": [
+      { "text": "King" },
+      { "text": "Knee" },
+      { "text": "Kite" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "section": "mcq",
+    "marks": 1,
+    "image": "./assests/images/1.png",
+    "sound": "./assests/sounds/flood.mp3",
+    "question": "Hear the word and choose the correct spelling:",
+    "options": [
+      { "text": "Flud" },
+      { "text": "Flod" },
+      { "text": "Flood" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "section": "mcq",
+    "marks": 1,
+    "image": "./assests/images/2.png",
+    "sound": "./assests/sounds/pool.mp3",
+    "question": "Hear the word and choose the correct spelling:",
+    "options": [
+      { "text": "Pole" },
+      { "text": "Pool" },
+      { "text": "Full" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Which word does not have a silent 'E'?",
+    "options": [
+      { "text": "Tree" },
+      { "text": "Like" },
+      { "text": "Time" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Which word in this sentence is a reflexive pronoun?<br> \"I made the cake myself.\"",
+    "options": [
+      { "text": "myself" },
+      { "text": "made" },
+      { "text": "cake" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Which sentence uses a reflexive pronoun correctly?",
+    "options": [
+      { "text": "He gave myself a gift." },
+      { "text": "The dog walked itself." },
+      { "text": "We told yourself a story." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Fill in the blank with the appropriate action verb.<br> We _____ our room every weekend.",
+    "options": [
+      { "text": "clean" },
+      { "text": "sleep" },
+      { "text": "cry" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Which is the action in \"The fish swims in the aquarium\"?",
+    "options": [
+      { "text": "fish" },
+      { "text": "swims" },
+      { "text": "aquarium" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Which is the action word in \"The girl skips rope\"?",
+    "options": [
+      { "text": "girl" },
+      { "text": "rope" },
+      { "text": "skips" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "section": "mcq",
+    "marks": 1,
+    "question": "In \"She runs in the park,\" what's the action verb?",
+    "options": [
+      { "text": "She" },
+      { "text": "runs" },
+      { "text": "in" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Which word is the action verb in \"The bird flies high\"?",
+    "options": [
+      { "text": "high" },
+      { "text": "bird" },
+      { "text": "flies" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "section": "mcq",
+    "marks": 1,
+    "question": "In \"They sing a happy song,\" the word \"happy\" is an action verb.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Fill in the silent letter to complete the word: <br><b>_NIGHT</b>",
+    "image": "./assests/images/3.png",
+    "sound": "./assests/sounds/knight.mp3",
+    "options": [
+      { "text": "K" },
+      { "text": "C" },
+      { "text": "F" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Fill in the blank:<br> The silent 'E' in 'hike' makes the 'I' sound ___.",
+    "options": [
+      { "text": "Short" },
+      { "text": "Long" },
+      { "text": "Silent" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "section": "mcq",
+    "marks": 1,
+    "question": "In \"sheep\", what sound does \"EE\" make?",
+    "options": [
+      { "text": "Short E like in bed" },
+      { "text": "Long E like in me" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "section": "mcq",
+    "marks": 1,
+    "question": "How many syllables are in the word \"tree\"?",
+    "options": [
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "3" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "section": "mcq",
+    "marks": 1,
+    "image": "./assests/images/4.png",
+    "sound": "./assests/sounds/speed.mp3",
+    "question": "Listen to the word and choose the correct word: /Speed/",
+    "options": [
+      { "text": "Spot" },
+      { "text": "Seed" },
+      { "text": "Speed" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "section": "mcq",
+    "marks": 1,
+    "image": "./assests/images/5.png",
+    "sound": "./assests/sounds/sheep.mp3",
+    "question": "Listen to the word and choose the correct word:",
+    "options": [
+      { "text": "See" },
+      { "text": "Sheep" },
+      { "text": "Ship" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 21,
+    "section": "mcq",
+    "marks": 1,
+    "image": "./assests/images/6.png",
+    "sound": "./assests/sounds/debt.mp3",
+    "question": "Hear the word and fill in the silent letter to complete the word.<br> <b>DE_T</b>",
+    "options": [
+      { "text": "B" },
+      { "text": "T" },
+      { "text": "H" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 22,
+    "section": "mcq",
+    "marks": 1,
+    "image": "./assests/images/7.png",
+    "sound": "./assests/sounds/comb.mp3",
+    "question": "Hear the word and fill in the silent letter to complete the word.<br><b>COM_</b>",
+    "options": [
+      { "text": "N" },
+      { "text": "O" },
+      { "text": "B" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 23,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Which word has a silent 'W'?",
+    "options": [
+      { "text": "Water" },
+      { "text": "Wrist" },
+      { "text": "Window" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 24,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Which word has a silent 'C'?",
+    "options": [
+      { "text": "Cat" },
+      { "text": "Cow" },
+      { "text": "Scene" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 25,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Which word has a silent 'W'?",
+    "options": [
+      { "text": "Write" },
+      { "text": "Water" },
+      { "text": "Window" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 26,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Fill in with the correct pronoun.<br>Tom is my brother. ___ plays football.",
+    "options": [
+      { "text": "He" },
+      { "text": "She" },
+      { "text": "They" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 27,
+    "section": "mcq",
+    "marks": 1,
+    "question": "\"We\" is a personal pronoun.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 28,
+    "section": "mcq",
+    "marks": 1,
+    "question": "\"Mine\" is a possessive pronoun.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 29,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Fill in the blank with the correct pronoun.<br> The ball is ___.",
+    "options": [
+      { "text": "me" },
+      { "text": "mine" },
+      { "text": "my" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 30,
+    "section": "mcq",
+    "marks": 1,
+    "question": "\"Them\" is a personal pronoun.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 31,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Find the helping verb:<br> \"The cat is sleeping on the bed.\"",
+    "options": [
+      { "text": "cat" },
+      { "text": "is" },
+      { "text": "sleeping" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 32,
+    "section": "mcq",
+    "marks": 1,
+    "question": "What's the helping verb in \"We are playing soccer\"?",
+    "options": [
+      { "text": "we" },
+      { "text": "soccer" },
+      { "text": "are" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 33,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Which is the helping verb in \"They were dancing at the party\"?",
+    "options": [
+      { "text": "They" },
+      { "text": "dancing" },
+      { "text": "were" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 34,
+    "section": "mcq",
+    "marks": 1,
+    "question": "\"Yours\" is which type of pronoun?",
+    "options": [
+      { "text": "Personal pronoun" },
+      { "text": "Possessive pronoun" },
+      { "text": "Reflexive pronoun" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 35,
+    "section": "mcq",
+    "marks": 1,
+    "question": "Fill in the blank with the correct helping verb.<br> \"The cat ___ sleeping.\"",
+    "options": [
+      { "text": "is" },
+      { "text": "are" },
+      { "text": "were" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 1,
+    "section": "mcq",
+    "marks": 1,
+     "passage": "The Happy Little Kite\n\nHigh in the sky flies a bright little kite, \nDancing and twirling in warm sunlight.\nThe wind pushes softly, up it goes high,\nFloating and gliding across the blue sky.\n\nChildren below laugh and run in the park,\nHolding the string from morning till dark.\nThe kite dips and sways with colours so bright,\nShining like a rainbow in the light.\n\nWhen the sun sets and the sky turns red,\nThe little kite slowly comes down instead.\nTired but happy after its flight,\nDreaming of flying again tomorrow’s light.",
+  "passageTitle": "Read the following story and answer the given questions below.",
+  "showPassage": true,
+    "question": "What is the poem mainly about?",
+    "options": [
+      { "text": "A flying kite in the sky" },
+      { "text": "A bird in the forest" },
+      { "text": "A boy playing football" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "section": "mcq",
+    "marks": 1,
+    "passageGroup": "reading",
+    "question": "What helps the kite fly higher?",
+    "options": [
+      { "text": "Rain" },
+      { "text": "The wind" },
+      { "text": "The trees" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "section": "mcq",
+    "marks": 1,
+    "passageGroup": "reading",
+    "question": "What happens when the sun begins to set?",
+    "options": [
+      { "text": "The kite flies higher" },
+      { "text": "The kite slowly comes down" },
+      { "text": "The kite disappears" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "section": "mcq",
+    "marks": 1,
+    "passageGroup": "reading",
+    "question": "How do the children feel while flying the kite?",
+    "options": [
+      { "text": "Sad" },
+      { "text": "Angry" },
+      { "text": "Happy" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "section": "mcq",
+    "marks": 1,
+    "passageGroup": "reading",
+    "question": "What is the moral of the poem?",
+    "options": [
+      { "text": "Nature and simple activities can bring happiness" },
+      { "text": "The wind is always strong" },
+      { "text": "Kites are better than toys" }
+    ],
+    "answer": 0
+  },
+  {
+          "questionNo": 1,
+          "marks": 5,
+          "section": "long",
+          "question": "Finish the Poem – “The Dancing Butterfly”<br>Read the first stanza of the poem below. Then use your imagination to complete the poem by writing two more stanzas. Each stanza should have 4 lines. Try to keep the poem fun and creative.<br><br>Stanza 1:<br>A little butterfly in colours bright, <br>Flies in the garden in warm sunlight. <br>It dances softly from flower to tree, <br>So happy and gentle, so light and free.",
+          "text_area": "",
+          "answer": ["Stanza 2:<br>It visits roses, red and sweet, <br>And yellow flowers beneath its feet. <br>It sips the nectar, then flies away, <br>Enjoying the warmth of the sunny day. <br><br>Stanza 3:<br>Soon the evening sky turns gold, <br>The butterfly feels a little cold. <br>It rests on a leaf for the quiet night, <br>Dreaming of flowers and morning light."]
+  }
+]
+
+    }
+  ]
+}
